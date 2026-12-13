@@ -1,0 +1,8 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"id":"P1","type":"pond"},"geometry":{"type":"Polygon","coordinates":[[[121.108,14.630],[121.110,14.630],[121.110,14.632],[121.108,14.632],[121.108,14.630]]]}},
+{"type":"Feature","properties":{"id":"P2","type":"pond"},"geometry":{"type":"Polygon","coordinates":[[[121.110,14.648],[121.112,14.648],[121.112,14.650],[121.110,14.650],[121.110,14.648]]]}},
+{"type":"Feature","properties":{"id":"P3","type":"pond"},"geometry":{"type":"Polygon","coordinates":[[[121.106,14.668],[121.108,14.668],[121.108,14.670],[121.106,14.670],[121.106,14.668]]]}},
+{"type":"Feature","properties":{"id":"P4","type":"levee"},"geometry":{"type":"Polygon","coordinates":[[[121.0950,14.630],[121.0954,14.630],[121.0954,14.636],[121.0950,14.636],[121.0950,14.630]]]}},
+{"type":"Feature","properties":{"id":"P5","type":"levee"},"geometry":{"type":"Polygon","coordinates":[[[121.0950,14.645],[121.0954,14.645],[121.0954,14.651],[121.0950,14.651],[121.0950,14.645]]]}},
+{"type":"Feature","properties":{"id":"P6","type":"levee"},"geometry":{"type":"Polygon","coordinates":[[[121.0950,14.660],[121.0954,14.660],[121.0954,14.666],[121.0950,14.666],[121.0950,14.660]]]}}
+]}
