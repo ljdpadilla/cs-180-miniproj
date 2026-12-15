@@ -1,0 +1,26 @@
+simulation_id,scenario_id,city,datetime,hour,flooded_area_km2,max_depth_m,rain_mm
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 09:00:00,0.0,0.0,0.0,1.2
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 10:00:00,1.0,0.0,0.0,0.4
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 11:00:00,2.0,0.0,0.0,2.4
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 12:00:00,3.0,0.0,0.0,5.3
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 13:00:00,4.0,0.0,0.0668087,5.0
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 14:00:00,5.0,0.108,0.28931046,4.1
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 15:00:00,6.0,0.4464,0.5535021,8.5
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 16:00:00,7.0,0.882,0.8666153,5.1
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 17:00:00,8.0,1.0512,1.0430088,2.3
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 18:00:00,9.0,1.1664,1.2215347,3.9
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 19:00:00,10.0,1.2996,1.502697,2.6
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 20:00:00,11.0,1.4148,1.7580185,5.8
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 21:00:00,12.0,1.5228,2.030779,5.3
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 22:00:00,13.0,1.6488,2.3835258,5.7
+S098_Mandaluyong,S098,Mandaluyong,2025-11-09 23:00:00,14.0,1.7316,2.70014,4.0
+S098_Mandaluyong,S098,Mandaluyong,2025-11-10 00:00:00,15.0,1.7856,2.9415646,3.7
+S098_Mandaluyong,S098,Mandaluyong,2025-11-10 01:00:00,16.0,1.8468,3.0928364,2.3
+S098_Mandaluyong,S098,Mandaluyong,2025-11-10 02:00:00,17.0,1.8828,3.2008095,2.6
+S098_Mandaluyong,S098,Mandaluyong,2025-11-10 03:00:00,18.0,1.9332,3.295744,2.0
+S098_Mandaluyong,S098,Mandaluyong,2025-11-10 04:00:00,19.0,1.9512,3.3805103,1.5
+S098_Mandaluyong,S098,Mandaluyong,2025-11-10 05:00:00,20.0,1.9872,3.457098,2.9
+S098_Mandaluyong,S098,Mandaluyong,2025-11-10 06:00:00,21.0,2.0412,3.5272388,1.6
+S098_Mandaluyong,S098,Mandaluyong,2025-11-10 07:00:00,22.0,2.0556,3.5740395,1.6
+S098_Mandaluyong,S098,Mandaluyong,2025-11-10 08:00:00,23.0,2.0916,3.6101494,1.4
+S098_Mandaluyong,S098,Mandaluyong,2025-11-10 09:00:00,24.0,2.1024,3.642107,0.0

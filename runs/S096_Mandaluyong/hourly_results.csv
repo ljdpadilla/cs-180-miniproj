@@ -1,0 +1,26 @@
+simulation_id,scenario_id,city,datetime,hour,flooded_area_km2,max_depth_m,rain_mm
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 01:00:00,0.0,0.0,0.0,12.3
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 02:00:00,1.0,0.0,0.0,1.4
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 03:00:00,2.0,0.0,0.0,4.6
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 04:00:00,3.0,0.036,0.20220566,3.5
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 05:00:00,4.0,0.1476,0.3659277,0.1
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 06:00:00,5.0,0.1728,0.42453098,0.1
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 07:00:00,6.0,0.1764,0.4141941,0.0
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 08:00:00,7.0,0.1764,0.4032364,0.0
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 09:00:00,8.0,0.1872,0.39852047,0.6
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 10:00:00,9.0,0.2016,0.40507603,0.1
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 11:00:00,10.0,0.2052,0.4092989,0.0
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 12:00:00,11.0,0.2052,0.41872025,0.1
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 13:00:00,12.0,0.2052,0.42364693,0.1
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 14:00:00,13.0,0.2052,0.427186,0.0
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 15:00:00,14.0,0.234,0.43348408,1.2
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 16:00:00,15.0,0.27,0.45002556,0.2
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 17:00:00,16.0,0.2772,0.46294117,0.0
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 18:00:00,17.0,0.2772,0.4715309,0.0
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 19:00:00,18.0,0.2772,0.47439575,0.0
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 20:00:00,19.0,0.2772,0.47553062,0.0
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 21:00:00,20.0,0.2808,0.47682,0.1
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 22:00:00,21.0,0.2808,0.47956753,0.1
+S096_Mandaluyong,S096,Mandaluyong,2025-11-03 23:00:00,22.0,0.2952,0.48244476,0.1
+S096_Mandaluyong,S096,Mandaluyong,2025-11-04 00:00:00,23.0,0.306,0.48587513,0.2
+S096_Mandaluyong,S096,Mandaluyong,2025-11-04 01:00:00,24.0,0.306,0.4912262,0.0

@@ -1,0 +1,121 @@
+
+------------ Welcome to SFINCS ------------
+
+  @@@@@  @@@@@@@ @@ @@  @@   @@@@   @@@@@
+ @@@ @@@ @@@@@@@ @@ @@@ @@ @@@@@@@ @@@ @@@
+ @@@     @@      @@ @@@ @@ @@   @@ @@@
+  @@@@@  @@@@@@  @@ @@@@@@ @@       @@@@@
+     @@@ @@      @@ @@ @@@ @@   @@     @@@
+ @@@ @@@ @@      @@ @@  @@  @@@@@@ @@@ @@@
+  @@@@@  @@      @@ @@   @   @@@@   @@@@@
+
+              ..............
+          ......:@@@@@@@@:......
+       ..::::..@@........@@.:::::..
+     ..:::::..@@..::..::..@@.::::::..
+    .::::::..@@............@@.:::::::.
+   .::::::..@@..............@@.:::::::.
+  .::::::::..@@............@@..::::::::.
+ .:::::::::...@@.@..@@..@.@@..::::::::::.
+ .:::::::::...:@@@..@@..@@@:..:::::::::..
+ ............@@.@@..@@..@@.@@............
+ ^^^~~^^~~^^@@..............@@^^^~^^^~~^^
+ .::::::::::@@..............@@.:::::::::.
+  .......:.@@.....@.....@....@@.:.......
+   .::....@@......@.@@@.@....@@.....::.
+    .:::~@@.:...:.@@...@@.:.:.@@~::::.
+     .::~@@@@@@@@@@.....@@@@@@@@@~::.
+       ..:~~~~~~~:.......:~~~~~~~:..
+          ......................
+              ..............
+
+------------------------------------------
+
+By running a SFINCS pre-compiled executable
+provided by Deltares, you accept the
+conditions of the Deltares SFINCS FreeWare
+Software License Agreement, see:
+https://download.deltares.nl/sfincs
+
+------------------------------------------
+
+Build-Revision: $Rev: v2.5.0 Hautacam Release 2026.02
+Build-Date: $Date: 2026-10-30
+
+------ Preparing model simulation --------
+
+Reading input file ...
+Info    : input grid interpreted as projected coordinates
+Info    : no Coriolis, as latitude is not specified in sfincs.inp
+Info    : advection scheme : first-order upwind
+Reading meteo data ...
+Info    : reading prcp file sfincs.precip
+Preparing domain ...
+Info    : using regular mesh
+Info    : turning on precipitation
+Info    : reading index file sfincs.ind
+Info    : reading mask file : sfincs.msk
+------------------------------------------
+Computational mesh
+------------------------------------------
+Number of active z points      :      8556
+Number of active u/v points    :     16927
+Info    : viscosity - nuvisc  =  0.600E+00
+Reading dep file : sfincs.dep
+
+------------------------------------------
+Processes
+------------------------------------------
+Subgrid topography   : no
+Quadtree refinement  : no
+Advection            : yes
+Viscosity            : yes
+Coriolis             : no
+Wind                 : no
+Atmospheric pressure : no
+Precipitation        : yes
+Infiltration         : no
+SnapWave             : no
+Wave paddles         : no
+------------------------------------------
+
+Initializing output ...
+
+---------- Starting simulation -----------
+---- Using 8 of 8 available threads ----
+
+   0% complete,       - s remaining ...
+   5% complete,   748.9 s remaining ...
+  10% complete,   713.5 s remaining ...
+  15% complete,   670.3 s remaining ...
+  20% complete,   631.0 s remaining ...
+  25% complete,   594.8 s remaining ...
+  30% complete,   556.5 s remaining ...
+  35% complete,   518.2 s remaining ...
+  40% complete,   477.3 s remaining ...
+  45% complete,   438.6 s remaining ...
+  50% complete,   398.3 s remaining ...
+  55% complete,   359.5 s remaining ...
+  60% complete,   319.1 s remaining ...
+  65% complete,   279.4 s remaining ...
+  70% complete,   239.1 s remaining ...
+  75% complete,   199.6 s remaining ...
+  80% complete,   159.4 s remaining ...
+  85% complete,   119.5 s remaining ...
+  90% complete,    79.7 s remaining ...
+  95% complete,    39.9 s remaining ...
+ 100% complete,     0.0 s remaining ...
+
+---------- Simulation finished -----------
+
+ Total time                   :    798.959
+ Time in input                :      0.029
+ Time in simulation           :    798.930 (100.0%)
+ Time in meteo forcing        :    266.280 ( 33.3%)
+ Time in momentum             :    399.399 ( 50.0%)
+ Time in continuity           :    133.162 ( 16.7%)
+ Time in output               :      0.055 (  0.0%)
+
+ Average time step (s)  :     15.145
+
+----------- Closing off SFINCS -----------

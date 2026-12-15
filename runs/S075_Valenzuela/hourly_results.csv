@@ -1,0 +1,26 @@
+simulation_id,scenario_id,city,datetime,hour,flooded_area_km2,max_depth_m,rain_mm
+S075_Valenzuela,S075,Valenzuela,2025-08-25 14:00:00,0.0,0.0,0.0,2.2
+S075_Valenzuela,S075,Valenzuela,2025-08-25 15:00:00,1.0,0.0,0.0,4.6
+S075_Valenzuela,S075,Valenzuela,2025-08-25 16:00:00,2.0,0.0,0.0,1.2
+S075_Valenzuela,S075,Valenzuela,2025-08-25 17:00:00,3.0,0.0,0.0,6.0
+S075_Valenzuela,S075,Valenzuela,2025-08-25 18:00:00,4.0,0.3024,0.4155035,3.0
+S075_Valenzuela,S075,Valenzuela,2025-08-25 19:00:00,5.0,1.2672,0.8611555,4.0
+S075_Valenzuela,S075,Valenzuela,2025-08-25 20:00:00,6.0,1.9872,1.0611925,1.0
+S075_Valenzuela,S075,Valenzuela,2025-08-25 21:00:00,7.0,2.2248,1.2012577,1.0
+S075_Valenzuela,S075,Valenzuela,2025-08-25 22:00:00,8.0,2.88,1.3058214,4.1
+S075_Valenzuela,S075,Valenzuela,2025-08-25 23:00:00,9.0,3.6648,1.4699593,2.6
+S075_Valenzuela,S075,Valenzuela,2025-08-26 00:00:00,10.0,4.2696,1.5877666,2.0
+S075_Valenzuela,S075,Valenzuela,2025-08-26 01:00:00,11.0,4.644,1.7032909,1.6
+S075_Valenzuela,S075,Valenzuela,2025-08-26 02:00:00,12.0,4.8924,1.782773,0.6
+S075_Valenzuela,S075,Valenzuela,2025-08-26 03:00:00,13.0,5.0544,1.823904,1.5
+S075_Valenzuela,S075,Valenzuela,2025-08-26 04:00:00,14.0,5.2956,1.8728504,1.2
+S075_Valenzuela,S075,Valenzuela,2025-08-26 05:00:00,15.0,5.5584,1.9173012,1.2
+S075_Valenzuela,S075,Valenzuela,2025-08-26 06:00:00,16.0,5.76,1.9647379,1.4
+S075_Valenzuela,S075,Valenzuela,2025-08-26 07:00:00,17.0,6.012,2.0168257,1.4
+S075_Valenzuela,S075,Valenzuela,2025-08-26 08:00:00,18.0,6.3612,2.0706263,2.6
+S075_Valenzuela,S075,Valenzuela,2025-08-26 09:00:00,19.0,6.5556,2.1214828,0.1
+S075_Valenzuela,S075,Valenzuela,2025-08-26 10:00:00,20.0,6.5556,2.1319294,0.1
+S075_Valenzuela,S075,Valenzuela,2025-08-26 11:00:00,21.0,6.5592,2.1341658,0.1
+S075_Valenzuela,S075,Valenzuela,2025-08-26 12:00:00,22.0,6.5916,2.1401653,0.2
+S075_Valenzuela,S075,Valenzuela,2025-08-26 13:00:00,23.0,6.6708,2.1508017,1.0
+S075_Valenzuela,S075,Valenzuela,2025-08-26 14:00:00,24.0,6.7932,2.177372,0.0

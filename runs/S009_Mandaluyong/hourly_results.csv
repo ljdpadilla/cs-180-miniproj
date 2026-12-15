@@ -1,0 +1,26 @@
+simulation_id,scenario_id,city,datetime,hour,flooded_area_km2,max_depth_m,rain_mm
+S009_Mandaluyong,S009,Mandaluyong,2025-01-30 13:00:00,0.0,0.0,0.0,0.8
+S009_Mandaluyong,S009,Mandaluyong,2025-01-30 14:00:00,1.0,0.0,0.0,2.2
+S009_Mandaluyong,S009,Mandaluyong,2025-01-30 15:00:00,2.0,0.0,0.0,1.3
+S009_Mandaluyong,S009,Mandaluyong,2025-01-30 16:00:00,3.0,0.0,0.0,1.9
+S009_Mandaluyong,S009,Mandaluyong,2025-01-30 17:00:00,4.0,0.0,0.0,1.7
+S009_Mandaluyong,S009,Mandaluyong,2025-01-30 18:00:00,5.0,0.0,0.0,0.8
+S009_Mandaluyong,S009,Mandaluyong,2025-01-30 19:00:00,6.0,0.0,0.0,0.2
+S009_Mandaluyong,S009,Mandaluyong,2025-01-30 20:00:00,7.0,0.0,0.0,0.1
+S009_Mandaluyong,S009,Mandaluyong,2025-01-30 21:00:00,8.0,0.0,0.0,0.7
+S009_Mandaluyong,S009,Mandaluyong,2025-01-30 22:00:00,9.0,0.0,0.0,0.3
+S009_Mandaluyong,S009,Mandaluyong,2025-01-30 23:00:00,10.0,0.0,0.057356834,1.6
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 00:00:00,11.0,0.0,0.1305666,0.6
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 01:00:00,12.0,0.0072,0.16525078,0.2
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 02:00:00,13.0,0.0144,0.17631721,0.1
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 03:00:00,14.0,0.018,0.18730354,0.2
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 04:00:00,15.0,0.0252,0.2087555,0.0
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 05:00:00,16.0,0.0252,0.21562195,0.0
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 06:00:00,17.0,0.0252,0.21934891,0.0
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 07:00:00,18.0,0.0252,0.22182465,0.0
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 08:00:00,19.0,0.0252,0.22232533,0.0
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 09:00:00,20.0,0.0252,0.22228622,0.0
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 10:00:00,21.0,0.0252,0.22358894,0.1
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 11:00:00,22.0,0.036,0.23262596,0.3
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 12:00:00,23.0,0.0468,0.25819778,0.6
+S009_Mandaluyong,S009,Mandaluyong,2025-01-31 13:00:00,24.0,0.0612,0.30049706,0.0

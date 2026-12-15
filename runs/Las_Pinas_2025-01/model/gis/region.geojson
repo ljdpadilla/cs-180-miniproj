@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "region",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32651" } },
-"features": [
-{"type":"Feature","properties":{"value":1.0},"geometry":{"type":"Polygon","coordinates":[[[280770.0,1587210.0],[280770.0,1602630.0],[287010.0,1602630.0],[287010.0,1587210.0],[280770.0,1587210.0]]]}}
-]
-}

@@ -1,0 +1,26 @@
+simulation_id,scenario_id,city,datetime,hour,flooded_area_km2,max_depth_m,rain_mm
+S084_Paranaque,S084,Paranaque,2025-10-03 03:00:00,0.0,0.0,0.0,0.3
+S084_Paranaque,S084,Paranaque,2025-10-03 04:00:00,1.0,0.0,0.0,0.2
+S084_Paranaque,S084,Paranaque,2025-10-03 05:00:00,2.0,0.0,0.0,0.2
+S084_Paranaque,S084,Paranaque,2025-10-03 06:00:00,3.0,0.0,0.0,0.2
+S084_Paranaque,S084,Paranaque,2025-10-03 07:00:00,4.0,0.0,0.0,0.4
+S084_Paranaque,S084,Paranaque,2025-10-03 08:00:00,5.0,0.0,0.0,0.8
+S084_Paranaque,S084,Paranaque,2025-10-03 09:00:00,6.0,0.0,0.0,3.3
+S084_Paranaque,S084,Paranaque,2025-10-03 10:00:00,7.0,0.0,0.0,1.8
+S084_Paranaque,S084,Paranaque,2025-10-03 11:00:00,8.0,0.0,0.0,1.8
+S084_Paranaque,S084,Paranaque,2025-10-03 12:00:00,9.0,0.0,0.06250477,3.4
+S084_Paranaque,S084,Paranaque,2025-10-03 13:00:00,10.0,0.1584,0.32396603,1.8
+S084_Paranaque,S084,Paranaque,2025-10-03 14:00:00,11.0,0.5832,0.5087099,1.9
+S084_Paranaque,S084,Paranaque,2025-10-03 15:00:00,12.0,1.0872,0.6656256,2.0
+S084_Paranaque,S084,Paranaque,2025-10-03 16:00:00,13.0,1.7856,0.7913227,3.3
+S084_Paranaque,S084,Paranaque,2025-10-03 17:00:00,14.0,2.6604,0.9398756,3.7
+S084_Paranaque,S084,Paranaque,2025-10-03 18:00:00,15.0,3.3876,1.0952282,2.2
+S084_Paranaque,S084,Paranaque,2025-10-03 19:00:00,16.0,3.762,1.209032,1.2
+S084_Paranaque,S084,Paranaque,2025-10-03 20:00:00,17.0,3.9348,1.3685541,0.4
+S084_Paranaque,S084,Paranaque,2025-10-03 21:00:00,18.0,4.0752,1.5070114,1.0
+S084_Paranaque,S084,Paranaque,2025-10-03 22:00:00,19.0,4.1688,1.5928135,0.0
+S084_Paranaque,S084,Paranaque,2025-10-03 23:00:00,20.0,4.194,1.6328173,0.0
+S084_Paranaque,S084,Paranaque,2025-10-04 00:00:00,21.0,4.2048,1.6405001,0.1
+S084_Paranaque,S084,Paranaque,2025-10-04 01:00:00,22.0,4.2552,1.6423092,0.7
+S084_Paranaque,S084,Paranaque,2025-10-04 02:00:00,23.0,4.4244,1.6481905,1.2
+S084_Paranaque,S084,Paranaque,2025-10-04 03:00:00,24.0,4.6692,1.6566162,0.0

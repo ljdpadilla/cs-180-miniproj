@@ -1,0 +1,26 @@
+simulation_id,scenario_id,city,datetime,hour,flooded_area_km2,max_depth_m,rain_mm
+S093_Muntinlupa,S093,Muntinlupa,2025-10-25 17:00:00,0.0,0.0,0.0,2.1
+S093_Muntinlupa,S093,Muntinlupa,2025-10-25 18:00:00,1.0,0.0,0.0,9.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-25 19:00:00,2.0,0.0,0.06147957,0.1
+S093_Muntinlupa,S093,Muntinlupa,2025-10-25 20:00:00,3.0,0.0,0.073301315,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-25 21:00:00,4.0,0.0,0.07653427,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-25 22:00:00,5.0,0.0,0.07985878,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-25 23:00:00,6.0,0.0,0.08118248,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 00:00:00,7.0,0.0,0.08118248,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 01:00:00,8.0,0.0,0.08118248,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 02:00:00,9.0,0.0,0.08118248,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 03:00:00,10.0,0.0,0.08118248,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 04:00:00,11.0,0.0,0.08118248,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 05:00:00,12.0,0.0,0.08118248,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 06:00:00,13.0,0.0,0.08118248,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 07:00:00,14.0,0.0,0.085110664,0.2
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 08:00:00,15.0,0.0,0.0943594,0.0
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 09:00:00,16.0,0.0,0.10044575,0.1
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 10:00:00,17.0,0.0,0.10700798,0.2
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 11:00:00,18.0,0.0,0.12358284,0.2
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 12:00:00,19.0,0.0,0.14021969,0.1
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 13:00:00,20.0,0.0036,0.15832806,0.2
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 14:00:00,21.0,0.018,0.17522717,0.2
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 15:00:00,22.0,0.018,0.19871044,0.1
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 16:00:00,23.0,0.036,0.21577263,0.4
+S093_Muntinlupa,S093,Muntinlupa,2025-10-26 17:00:00,24.0,0.072,0.2473135,0.0

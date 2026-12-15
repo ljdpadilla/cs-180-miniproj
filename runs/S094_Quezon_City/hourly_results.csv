@@ -1,0 +1,26 @@
+simulation_id,scenario_id,city,datetime,hour,flooded_area_km2,max_depth_m,rain_mm
+S094_Quezon_City,S094,Quezon City,2025-10-29 20:00:00,0.0,0.0,0.0,0.0
+S094_Quezon_City,S094,Quezon City,2025-10-29 21:00:00,1.0,0.0,0.0,0.0
+S094_Quezon_City,S094,Quezon City,2025-10-29 22:00:00,2.0,0.0,0.0,0.1
+S094_Quezon_City,S094,Quezon City,2025-10-29 23:00:00,3.0,0.0,0.0,0.5
+S094_Quezon_City,S094,Quezon City,2025-10-30 00:00:00,4.0,0.0,0.0,0.3
+S094_Quezon_City,S094,Quezon City,2025-10-30 01:00:00,5.0,0.0,0.0,0.1
+S094_Quezon_City,S094,Quezon City,2025-10-30 02:00:00,6.0,0.0,0.0,0.1
+S094_Quezon_City,S094,Quezon City,2025-10-30 03:00:00,7.0,0.0,0.0,2.1
+S094_Quezon_City,S094,Quezon City,2025-10-30 04:00:00,8.0,0.0,0.0,2.7
+S094_Quezon_City,S094,Quezon City,2025-10-30 05:00:00,9.0,0.0,0.0,1.6
+S094_Quezon_City,S094,Quezon City,2025-10-30 06:00:00,10.0,0.0,0.0,4.2
+S094_Quezon_City,S094,Quezon City,2025-10-30 07:00:00,11.0,0.2376,0.45763397,0.2
+S094_Quezon_City,S094,Quezon City,2025-10-30 08:00:00,12.0,0.504,0.57660294,0.1
+S094_Quezon_City,S094,Quezon City,2025-10-30 09:00:00,13.0,0.5832,0.61533356,0.1
+S094_Quezon_City,S094,Quezon City,2025-10-30 10:00:00,14.0,0.6876,0.6165848,0.2
+S094_Quezon_City,S094,Quezon City,2025-10-30 11:00:00,15.0,0.8244,0.6187782,0.2
+S094_Quezon_City,S094,Quezon City,2025-10-30 12:00:00,16.0,1.944,0.8259468,3.0
+S094_Quezon_City,S094,Quezon City,2025-10-30 13:00:00,17.0,3.8124,1.2327385,0.5
+S094_Quezon_City,S094,Quezon City,2025-10-30 14:00:00,18.0,4.3812,1.3265648,0.4
+S094_Quezon_City,S094,Quezon City,2025-10-30 15:00:00,19.0,4.5252,1.3688202,0.0
+S094_Quezon_City,S094,Quezon City,2025-10-30 16:00:00,20.0,4.5792,1.3745117,0.1
+S094_Quezon_City,S094,Quezon City,2025-10-30 17:00:00,21.0,5.274,1.4969444,1.6
+S094_Quezon_City,S094,Quezon City,2025-10-30 18:00:00,22.0,6.7176,1.8007584,1.8
+S094_Quezon_City,S094,Quezon City,2025-10-30 19:00:00,23.0,9.7524,2.4073524,6.5
+S094_Quezon_City,S094,Quezon City,2025-10-30 20:00:00,24.0,14.0652,3.6809082,0.0

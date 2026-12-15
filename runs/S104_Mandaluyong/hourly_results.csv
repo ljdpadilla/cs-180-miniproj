@@ -1,0 +1,26 @@
+simulation_id,scenario_id,city,datetime,hour,flooded_area_km2,max_depth_m,rain_mm
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 00:00:00,0.0,0.0,0.0,1.7
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 01:00:00,1.0,0.0,0.0,3.0
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 02:00:00,2.0,0.0,0.0,1.4
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 03:00:00,3.0,0.0,0.0,2.6
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 04:00:00,4.0,0.0,0.0,0.3
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 05:00:00,5.0,0.0,0.0,0.2
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 06:00:00,6.0,0.0,0.0,1.0
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 07:00:00,7.0,0.0,0.076291084,3.2
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 08:00:00,8.0,0.0684,0.22648811,3.2
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 09:00:00,9.0,0.1692,0.38883114,0.3
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 10:00:00,10.0,0.2016,0.4279852,0.4
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 11:00:00,11.0,0.2448,0.429101,1.7
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 12:00:00,12.0,0.3132,0.4678688,1.3
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 13:00:00,13.0,0.396,0.53872776,2.0
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 14:00:00,14.0,0.5292,0.6276512,2.6
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 15:00:00,15.0,0.684,0.7347927,1.1
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 16:00:00,16.0,0.7164,0.79922867,0.3
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 17:00:00,17.0,0.7272,0.82629395,0.1
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 18:00:00,18.0,0.7308,0.83400726,0.2
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 19:00:00,19.0,0.7344,0.84623146,0.3
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 20:00:00,20.0,0.738,0.8611183,0.2
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 21:00:00,21.0,0.7452,0.870245,0.1
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 22:00:00,22.0,0.756,0.88152313,0.4
+S104_Mandaluyong,S104,Mandaluyong,2025-11-25 23:00:00,23.0,0.8532,0.921608,2.9
+S104_Mandaluyong,S104,Mandaluyong,2025-11-26 00:00:00,24.0,0.9936,1.024416,0.0

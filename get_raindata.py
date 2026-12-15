@@ -26,12 +26,8 @@ metro_manila_lgus = {
     "Valenzuela": (14.7011, 120.9830),
 }
 
-date_ranges = [
-    ("2025-01-01", "2025-01-31"),
-    ("2025-04-01", "2025-04-30"),
-    ("2025-08-01", "2025-08-31"),
-    ("2025-12-01", "2025-12-31"),
-]
+start_date = "2025-01-01"
+end_date = "2025-12-31"
 
 cache_session = requests_cache.CachedSession(
     ".cache",
@@ -54,62 +50,56 @@ cities = list(metro_manila_lgus.keys())
 latitudes = [v[0] for v in metro_manila_lgus.values()]
 longitudes = [v[1] for v in metro_manila_lgus.values()]
 
+params = {
+    "latitude": latitudes,
+    "longitude": longitudes,
+    "start_date": start_date,
+    "end_date": end_date,
+    "hourly": "rain",
+    "timezone": "Asia/Manila"
+}
+
+print("Downloading complete 2025 rainfall data...")
+
+responses = openmeteo.weather_api(
+    url,
+    params=params
+)
+
 all_records = []
 
-for start_date, end_date in date_ranges:
+for city, response in zip(cities, responses):
 
-    print(
-        f"Downloading {start_date} to {end_date}"
-    )
+    hourly = response.Hourly()
 
-    params = {
-        "latitude": latitudes,
-        "longitude": longitudes,
-        "start_date": start_date,
-        "end_date": end_date,
-        "hourly": "rain",
-        "timezone": "Asia/Manila"
-    }
+    rain_values = hourly.Variables(0).ValuesAsNumpy()
 
-    responses = openmeteo.weather_api(
-        url,
-        params=params
-    )
+    timestamps = pd.date_range(
+        start=pd.to_datetime(
+            hourly.Time(),
+            unit="s",
+            utc=True
+        ),
+        end=pd.to_datetime(
+            hourly.TimeEnd(),
+            unit="s",
+            utc=True
+        ),
+        freq=pd.Timedelta(
+            seconds=hourly.Interval()
+        ),
+        inclusive="left"
+    ).tz_convert("Asia/Manila")
 
-    for city, response in zip(cities, responses):
+    city_df = pd.DataFrame({
+        "city": city,
+        "datetime": timestamps,
+        "rain_mm": rain_values
+    })
 
-        hourly = response.Hourly()
+    all_records.append(city_df)
 
-        rain_values = hourly.Variables(0).ValuesAsNumpy()
-
-        timestamps = pd.date_range(
-            start=pd.to_datetime(
-                hourly.Time(),
-                unit="s",
-                utc=True
-            ),
-            end=pd.to_datetime(
-                hourly.TimeEnd(),
-                unit="s",
-                utc=True
-            ),
-            freq=pd.Timedelta(
-                seconds=hourly.Interval()
-            ),
-            inclusive="left"
-        ).tz_convert("Asia/Manila")
-
-        city_df = pd.DataFrame({
-            "city": city,
-            "datetime": timestamps,
-            "rain_mm": rain_values
-        })
-
-        all_records.append(city_df)
-
-        print(
-            f"  {city}: {len(city_df)} rows"
-        )
+    print(f"{city}: {len(city_df)} rows")
 
 final_df = pd.concat(
     all_records,
@@ -117,27 +107,20 @@ final_df = pd.concat(
 )
 
 final_df["month"] = (
-    final_df["datetime"]
-    .dt.strftime("%Y-%m")
+    final_df["datetime"].dt.strftime("%Y-%m")
 )
 
-output_file = (
-    "metro_manila_hourly_rain_2025_selected_months.csv"
-)
+final_df = final_df.sort_values(
+    ["city", "datetime"]
+).reset_index(drop=True)
+
+output_file = "metro_manila_hourly_rain_2025.csv"
 
 final_df.to_csv(
     output_file,
     index=False
 )
 
-print(
-    f"\nSaved {len(final_df):,} rows"
-)
-
-print(
-    f"Output: {output_file}"
-)
-
-print(
-    final_df.head()
-)
+print(f"\nSaved {len(final_df):,} rows")
+print(f"Output: {output_file}")
+print(final_df.head())

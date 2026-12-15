@@ -1,0 +1,26 @@
+simulation_id,scenario_id,city,datetime,hour,flooded_area_km2,max_depth_m,rain_mm
+S076_Mandaluyong,S076,Mandaluyong,2025-08-30 16:00:00,0.0,0.0,0.0,10.5
+S076_Mandaluyong,S076,Mandaluyong,2025-08-30 17:00:00,1.0,0.0,0.0,2.5
+S076_Mandaluyong,S076,Mandaluyong,2025-08-30 18:00:00,2.0,0.0,0.0,0.3
+S076_Mandaluyong,S076,Mandaluyong,2025-08-30 19:00:00,3.0,0.0,0.0,2.3
+S076_Mandaluyong,S076,Mandaluyong,2025-08-30 20:00:00,4.0,0.0,0.061694145,0.1
+S076_Mandaluyong,S076,Mandaluyong,2025-08-30 21:00:00,5.0,0.0,0.113928795,0.6
+S076_Mandaluyong,S076,Mandaluyong,2025-08-30 22:00:00,6.0,0.0,0.14388943,0.4
+S076_Mandaluyong,S076,Mandaluyong,2025-08-30 23:00:00,7.0,0.0036,0.16116238,1.0
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 00:00:00,8.0,0.0252,0.20491982,0.0
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 01:00:00,9.0,0.0288,0.21179199,0.0
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 02:00:00,10.0,0.0288,0.22936344,0.0
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 03:00:00,11.0,0.0288,0.23397255,0.0
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 04:00:00,12.0,0.0288,0.23687553,0.0
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 05:00:00,13.0,0.0288,0.23825264,0.0
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 06:00:00,14.0,0.0288,0.23815346,0.0
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 07:00:00,15.0,0.036,0.24498463,0.3
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 08:00:00,16.0,0.0432,0.26057053,0.2
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 09:00:00,17.0,0.0468,0.279768,0.2
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 10:00:00,18.0,0.054,0.29846287,0.2
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 11:00:00,19.0,0.0576,0.31886673,0.2
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 12:00:00,20.0,0.1332,0.37863445,4.2
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 13:00:00,21.0,0.27,0.45247364,0.7
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 14:00:00,22.0,0.3096,0.47244644,0.4
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 15:00:00,23.0,0.342,0.50045776,0.6
+S076_Mandaluyong,S076,Mandaluyong,2025-08-31 16:00:00,24.0,0.378,0.53274536,0.0

@@ -1,0 +1,26 @@
+simulation_id,scenario_id,city,datetime,hour,flooded_area_km2,max_depth_m,rain_mm
+S063_Mandaluyong,S063,Mandaluyong,2025-07-23 15:00:00,0.0,0.0,0.0,7.3
+S063_Mandaluyong,S063,Mandaluyong,2025-07-23 16:00:00,1.0,0.0,0.0,2.6
+S063_Mandaluyong,S063,Mandaluyong,2025-07-23 17:00:00,2.0,0.0,0.0,3.2
+S063_Mandaluyong,S063,Mandaluyong,2025-07-23 18:00:00,3.0,0.0,0.07518387,3.0
+S063_Mandaluyong,S063,Mandaluyong,2025-07-23 19:00:00,4.0,0.072,0.22871113,3.8
+S063_Mandaluyong,S063,Mandaluyong,2025-07-23 20:00:00,5.0,0.2304,0.42472172,2.1
+S063_Mandaluyong,S063,Mandaluyong,2025-07-23 21:00:00,6.0,0.3204,0.46730995,1.5
+S063_Mandaluyong,S063,Mandaluyong,2025-07-23 22:00:00,7.0,0.396,0.5301361,0.9
+S063_Mandaluyong,S063,Mandaluyong,2025-07-23 23:00:00,8.0,0.4608,0.59337616,1.2
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 00:00:00,9.0,0.522,0.653759,1.0
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 01:00:00,10.0,0.6912,0.7286701,3.6
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 02:00:00,11.0,0.8496,0.88139343,3.6
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 03:00:00,12.0,1.044,1.0272617,4.1
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 04:00:00,13.0,1.1916,1.2389145,4.2
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 05:00:00,14.0,1.332,1.5905075,4.2
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 06:00:00,15.0,1.4724,1.8314705,4.4
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 07:00:00,16.0,1.5372,2.1174946,3.6
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 08:00:00,17.0,1.5912,2.345539,2.7
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 09:00:00,18.0,1.6416,2.5141773,0.5
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 10:00:00,19.0,1.656,2.608965,0.2
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 11:00:00,20.0,1.6704,2.6665058,1.7
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 12:00:00,21.0,1.7064,2.7453098,3.1
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 13:00:00,22.0,1.7784,2.8971844,6.3
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 14:00:00,23.0,1.872,3.1011124,4.6
+S063_Mandaluyong,S063,Mandaluyong,2025-07-24 15:00:00,24.0,1.962,3.2846813,0.0

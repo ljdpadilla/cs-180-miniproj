@@ -1,0 +1,2 @@
+simulation_id,scenario_id,city,start,end,duration_hours,total_rain_mm,max_hourly_rain_mm,max_flooded_area_km2,max_depth_m
+S063_Malabon,S063,Malabon,2025-07-23 15:00:00,2025-07-24 15:00:00,24.0,84.80000000000001,10.7,6.768,2.885668992996216
